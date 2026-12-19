@@ -1,0 +1,16 @@
+📖 Bot 管理命令说明
+
+1. /about
+   查看当前帮助文档。
+
+2. /block
+   封禁用户。
+   使用方法：回复用户消息发送 /block
+   或发送 /block 用户ID
+
+3. /unblock
+   解除用户封禁。
+   使用方法：发送 /unblock 用户ID
+
+4. /start
+   查看 Bot 欢迎信息。
